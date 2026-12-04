@@ -190,7 +190,14 @@ ul {
   position: absolute;
 }
 
+.superior2 {
+  z-index: 1;
+  isolation: isolate;
+  color-scheme: only light;
+}
 .borrado2 {
+  z-index: 0;
+  pointer-events: none;
   width: 35rem;
   height: 35rem;
   background: linear-gradient(90deg, #3400ad, #ac98da);
